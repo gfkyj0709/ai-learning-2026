@@ -1,3 +1,11 @@
 **/target/
 **/.mvn/wrapper/maven-wrapper.jar
 *.class
+
+# Local vector store / SQLite files
+**/chroma/
+*.sqlite3
+*.sqlite3-*
+
+# Logs / env
+*.log
